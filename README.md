@@ -36,7 +36,6 @@ pyramid_matakuliah/
 - Virtual environment (disarankan)
 - Untuk praktikum: SQLite sudah mencukupi (default)
 
-      ---
 ## Instalasi & Setup
 1. Buat virtual environment dan aktifkan:
 ```bash
