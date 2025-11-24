@@ -1,0 +1,5 @@
+pyramid==2.1
+SQLAlchemy==1.4.49
+alembic==1.11.1
+waitress==2.2.0
+pyramid_debugtoolbar==4.6
